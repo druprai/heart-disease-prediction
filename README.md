@@ -34,11 +34,13 @@ The project explores patient demographics, clinical measurements, and patterns a
 | F1 Score | 89.9% | 90.5% |
 | ROC-AUC | 93.3% | 92.8% |
 
-## Key Findings
-- Heart disease rates increased across the age groups in this dataset.
-- Male patients had a higher observed disease rate than female patients in this dataset.
-- ST slope, maximum heart rate, and Oldpeak were among the most important features in the Random Forest model.
-- Random Forest achieved slightly higher accuracy, recall, and F1 score than Logistic Regression.
+Random Forest achieved slightly higher accuracy, recall, and F1-score on this test split. Logistic Regression achieved slightly higher precision and ROC-AUC.
+
+## Key Overall Findings
+- The dataset contained 918 patient records, including 508 with heart disease and 410 without.
+- Heart disease prevalence increased across the age groups analyzed, from 32.5% for patients under 40 to 73.12% for patients aged 60 and above.
+- The observed heart disease rate was higher among male patients (63.2%) than female patients (25.9%) in this dataset.
+- ST slope, maximum heart rate, Oldpeak, chest pain type, and age were among the features the Random Forest model relied on most.
 
 ## Limitations
 - The dataset contains 918 patient records and may not represent the general population.
@@ -48,6 +50,15 @@ The project explores patient demographics, clinical measurements, and patterns a
 
 ## Dataset
 Heart Failure Prediction Dataset: https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction
+
+## How to Run
+1. Download the dataset from the Kaggle link above.
+2. Open heart_disease_analysis.ipynb in Google Colab or Jupyter Notebook.
+3. Upload heart.csv to the notebook environment.
+4. Run the notebook cells in order.
+
+## Project Files
+heart_disease_analysis.ipynb – Full analysis, SQL queries, visualizations, model development, and evaluation.
 
 ## Disclaimer
 This project is for educational and portfolio purposes only. It is not a clinically validated diagnostic tool.
